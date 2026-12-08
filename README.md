@@ -5,18 +5,26 @@
 </p> <div align="right" style="margin-top: 8px;">
         <i style="color: #8b949e; font-size: 0.5em;">- Makoto Yukey </i>
 </div> --->
-
 ![hippo](https://cdn.imageurlgenerator.com/uploads/66f8bf4c-80dc-4be7-84eb-436aa28f7d3a.gif)
+
+<div align="center">
+<details>
+  <summary>⊹ ࣪ ʙᴇꜰᴏʀᴇ ᴡᴇ ɪɴᴛᴇʀᴀᴄᴛ ˖໒꒱
+  </summary>
+  
+- 𝘉𝘢𝘥 𝘭𝘢𝘯𝘨𝘶𝘢𝘨𝘦 (｡•́︿•̀｡)
+- 𝘓𝘦𝘮𝘮𝘦 𝘬𝘯𝘰𝘸 𝘢𝘣𝘰𝘶𝘵 𝘺𝘰𝘶𝘳 𝘣𝘰𝘶𝘯𝘥𝘢𝘳𝘪𝘦𝘴! 
+- 𝘐 𝘸𝘰𝘶𝘭𝘥 𝘭𝘰𝘷𝘦 𝘵𝘰 𝘴𝘩𝘢𝘳𝘦 𝘮𝘺 𝘣𝘪𝘢𝘴𝘦𝘴 𝘸𝘪𝘵𝘩 𝘶, 𝘭𝘰𝘰𝘬 𝘰𝘶𝘵 𝘪𝘧 𝘶𝘳 𝘨𝘢𝘵𝘦𝘬𝘦𝘦𝘱𝘦𝘳
+  </details>
+  </div>
   
   <p align="center">
-  <a href=https://4everblue.atabook.org/> ⋆.˚‎新𝘣𝘰𝘰𝘬₊⊹</a> 
-      <a href=https://en.pronouns.page/@id-smile> ꣑ৎ𝘱𝘳𝘰𝘯𝘰𝘶𝘯𝘴.𝘱𝘢𝘨𝘦₊⊹</a>
-</p>
+  <a href=https://4everblue.atabook.org/> ⋆.˚‎新ʙᴏᴏᴋ₊⊹</a> 
 
+![footer](https://cdn.imageurlgenerator.com/uploads/4c6b2535-c07f-4363-a2b1-95d47c8a8574.jpeg)
 
 
     
-<!--All of you make me sick,kys please.. -->
 
 
 
