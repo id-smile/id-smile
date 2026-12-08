@@ -5,11 +5,16 @@
 </p> <div align="right" style="margin-top: 8px;">
         <i style="color: #8b949e; font-size: 0.5em;">- Makoto Yukey </i>
 </div> --->
-![hippo](https://cdn.imageurlgenerator.com/uploads/66f8bf4c-80dc-4be7-84eb-436aa28f7d3a.gif)
+<div align="center">
+  
+![](https://komarev.com/ghpvc/?username=id-smile&color=ddaacc&label=stalkers)
+</div>
+
+![header](https://cdn.imageurlgenerator.com/uploads/4c6b2535-c07f-4363-a2b1-95d47c8a8574.jpeg)
 
 <div align="center">
 <details>
-  <summary>⊹ ࣪ ʙᴇꜰᴏʀᴇ ᴡᴇ ɪɴᴛᴇʀᴀᴄᴛ ˖໒꒱
+  <summary>⊹ ࣪ ᴍᴜꜱᴛ ʀᴇᴀᴅ ˖໒꒱
   </summary>
   
 - 𝘉𝘢𝘥 𝘭𝘢𝘯𝘨𝘶𝘢𝘨𝘦 (｡•́︿•̀｡)
@@ -20,8 +25,6 @@
   
   <p align="center">
   <a href=https://4everblue.atabook.org/> ⋆.˚‎新ʙᴏᴏᴋ₊⊹</a> 
-
-![footer](https://cdn.imageurlgenerator.com/uploads/4c6b2535-c07f-4363-a2b1-95d47c8a8574.jpeg)
 
 
     
