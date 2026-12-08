@@ -6,8 +6,7 @@
         <i style="color: #8b949e; font-size: 0.5em;">- Makoto Yukey </i>
 </div> --->
 
-
-  ![mzk](giphy.gif)
+![hippo](https://cdn.imageurlgenerator.com/uploads/66f8bf4c-80dc-4be7-84eb-436aa28f7d3a.gif)
   
   <p align="center">
   <a href=https://4everblue.atabook.org/> ⋆.˚‎新𝘣𝘰𝘰𝘬₊⊹</a> 
