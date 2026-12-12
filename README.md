@@ -23,6 +23,14 @@
   </details>
   </div>
   
+    <div align="center">
+<details>
+  <summary> 𓄲 ᴍᴏʀᴇ ᴀʙᴏᴜᴛ ᴍᴇ 𓈒  !
+  </summary>
+
+  [゛𝘮𝘶𝘴𝘵 𝘳𝘦𝘢𝘥⸝⸝.ᐟ⋆](./mustread.md)
+  </details>
+  
   <p align="center">
   <a href=https://4everblue.atabook.org/> ⋆.˚‎新ʙᴏᴏᴋ₊⊹</a> 
 
