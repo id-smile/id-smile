@@ -28,7 +28,7 @@
   <summary> 𓄲 ᴍᴏʀᴇ ᴀʙᴏᴜᴛ ᴍᴇ 𓈒  !
   </summary>
 
-  [゛𝘮𝘦𝘥𝘪𝘢𝘴⸝⸝.ᐟ⋆](./mustread.md)
+  [゛𝘮𝘦𝘥𝘪𝘢𝘴⸝⸝.ᐟ⋆](./medias.md)
   </details>
   
   <p align="center">
