@@ -13,7 +13,9 @@
 
 <a href="https://ibb.co/jPTLwpPj"><img src="https://i.ibb.co/q3dRgZ32/IMG-3524.jpg" alt="IMG-3524" border="0"></a>
 
-[![uk](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=DDAACC&width=435&lines=╰┈➤+𝙃𝙖𝙫𝙞𝙣𝙜+𝙛𝙞𝙘𝙩𝙞𝙤𝙣𝙖𝙡+𝙥𝙧𝙚𝙛𝙚𝙧𝙚𝙣𝙘𝙚+≠+𝙥𝙧𝙤𝙗𝙡𝙚𝙢𝙖𝙩𝙞𝙘+.)](https://git.io/typing-svg)
+<!--
+
+-->
 
 # 📍Boundaries. 
 - 𝘚𝘶𝘱𝘱𝘰𝘳𝘵𝘪𝘯𝘨 𝘢𝘭𝘭 𝘺𝘶𝘮𝘦𝘴𝘩𝘪𝘱𝘴 𝘰𝘧 𝘮𝘺 𝘧𝘳𝘪𝘦𝘯𝘥𝘴.
