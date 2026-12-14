@@ -11,6 +11,8 @@
 
 ⟶ ɪꜰ ᴛʜᴇʏ ᴀʀᴇ ᴘᴏꜱᴛᴇᴅ ᴏɴ ᴍʏ ᴀᴄᴄᴏᴜɴᴛ, ʏᴏᴜ ᴡɪʟʟ ʙᴇ ʜɪᴅᴅᴇɴ ꜰʀᴏᴍ ᴛʜᴇᴍ. ᴅᴏɴ'ᴛ ᴡᴏʀʀʏ ((´д｀)). 
 
+<a href="https://ibb.co/jPTLwpPj"><img src="https://i.ibb.co/q3dRgZ32/IMG-3524.jpg" alt="IMG-3524" border="0"></a>
+
 [![uk](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=DDAACC&width=435&lines=╰┈➤+𝙃𝙖𝙫𝙞𝙣𝙜+𝙛𝙞𝙘𝙩𝙞𝙤𝙣𝙖𝙡+𝙥𝙧𝙚𝙛𝙚𝙧𝙚𝙣𝙘𝙚+≠+𝙥𝙧𝙤𝙗𝙡𝙚𝙢𝙖𝙩𝙞𝙘+.)](https://git.io/typing-svg)
 
 # 📍Boundaries. 
@@ -22,16 +24,12 @@
 ｀)). 
 
 [![ok](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=DDAACC&width=435&lines=╰┈➤+ᴜɴꜰʀɪᴇɴᴅ+ᴏʀ+ʙʟᴏᴄᴋ+ꜰʀᴇᴇʟʏ+ɪꜰ+ᴜ+ᴅᴏ+ᴍɪɴᴅ+.)](https://git.io/typing-svg)
-  
-![mizzok](https://cdn.imageurlgenerator.com/uploads/44c1b9f2-3d52-42d2-b544-321aa1de0693.jpeg)
 
 # 🔒 Do not interact. 
-- 𝘝𝘪𝘤𝘵𝘪𝘮 𝘣𝘭𝘢𝘮𝘪𝘯𝘨, 𝘻1𝘰𝘯𝘪𝘴𝘵, 𝘳𝘢𝘤𝘪𝘴𝘵, 𝘩𝘰𝘮𝘰𝘱𝘩𝘰𝘣𝘪𝘤, 𝘮𝘪𝘴𝘰𝘨𝘺𝘯𝘪𝘴. 
+- 𝘝𝘪𝘤𝘵𝘪𝘮 𝘣𝘭𝘢𝘮𝘪𝘯𝘨, 𝘻1𝘰𝘯𝘪𝘴𝘵, 𝘳𝘢𝘤𝘪𝘴𝘵, 𝘩𝘰𝘮𝘰𝘱𝘩𝘰𝘣𝘪𝘤, 𝘮𝘪𝘴𝘰𝘨𝘺𝘯𝘪𝘴𝘵. 
 - 𝘚𝘶𝘱𝘱𝘰𝘳𝘵𝘪𝘯𝘨 𝘈𝘐 𝘪𝘯 𝘢𝘳𝘵
 - 𝘉𝘭𝘢𝘮𝘪𝘯𝘨 𝘳𝘦𝘢𝘭 𝘱𝘦𝘳𝘴𝘰𝘯 𝘣𝘦𝘤𝘢𝘶𝘴𝘦 𝘰𝘧 𝘵𝘩𝘦𝘪𝘳 𝘢𝘱𝘱𝘦𝘢𝘳𝘢𝘯𝘤𝘦, 𝘴𝘦𝘹𝘶𝘢𝘭𝘪𝘵𝘺, 𝘥𝘪𝘴𝘢𝘣𝘪𝘭𝘪𝘵𝘺, 𝘥𝘳𝘦𝘴𝘴𝘪𝘯𝘨 𝘴𝘵𝘺𝘭𝘦
 - 𝘊𝘢𝘯𝘯𝘰𝘵 𝘵𝘦𝘭𝘭 𝘵𝘩𝘦 𝘥𝘪𝘧𝘧𝘦𝘳𝘦𝘯𝘤𝘦 𝘣𝘦𝘵𝘸𝘦𝘦𝘯 𝘳𝘦𝘢𝘭𝘪𝘵𝘺 𝘢𝘯𝘥 𝘧𝘪𝘤𝘵𝘪𝘰𝘯.
 
-<p align="center">
-  <img src="https://ibb.co/q3R4LgRb" width="300" alt="mzk">
-</p>
+<a href="https://ibb.co/8DZ6kxMb"><img src="https://i.ibb.co/6RCgQtY8/Kh-ng-C-Ti-u-615-20261214225810.png" alt="Kh-ng-C-Ti-u-615-20261214225810" border="0"></a>
 
