@@ -10,7 +10,7 @@
 ![](https://komarev.com/ghpvc/?username=id-smile&color=ddaacc&label=stalkers)
 </div>
 
-![header](https://cdn.imageurlgenerator.com/uploads/4c6b2535-c07f-4363-a2b1-95d47c8a8574.jpeg)
+<a href="https://ibb.co/4qQyXyZ"><img src="https://i.ibb.co/6MdhThR/IMG-3607.jpg" alt="IMG-3607" border="0"></a>
 
 <div align="center">
 <details>
